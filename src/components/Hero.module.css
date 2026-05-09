@@ -1,0 +1,77 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 1.5rem 4rem;
+  text-align: center;
+  position: relative;
+}
+
+.name {
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.headline {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
+.cta {
+  margin-top: 2.5rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 1.4rem;
+  background: #000;
+  color: #fff;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: transform 150ms ease, opacity 150ms ease;
+}
+
+.cta:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+.ctaPrompt {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.chevron {
+  position: absolute;
+  bottom: 4rem;
+  color: var(--muted);
+  display: inline-flex;
+  animation: nudge 2.4s ease-in-out infinite;
+}
+
+.chevron:hover {
+  color: var(--fg);
+}
+
+@keyframes nudge {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(4px);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 600px) {
+  .chevron {
+    bottom: 2rem;
+  }
+}

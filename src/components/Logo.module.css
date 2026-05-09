@@ -1,0 +1,30 @@
+.logo {
+  position: fixed;
+  top: 1.75rem;
+  left: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  z-index: 10;
+  user-select: none;
+}
+
+.glyph {
+  font-size: 1.4rem;
+  line-height: 1;
+  font-weight: 500;
+}
+
+.initial {
+  font-size: 1.4rem;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+@media (max-width: 600px) {
+  .logo {
+    top: 1rem;
+    left: 1rem;
+  }
+}

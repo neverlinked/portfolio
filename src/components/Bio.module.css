@@ -1,0 +1,12 @@
+.bio {
+  max-width: 38rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--fg);
+}
+
+.lead {
+  font-weight: 700;
+}

@@ -1,0 +1,10 @@
+.info {
+  padding-bottom: 4rem;
+}
+
+.divider {
+  max-width: 56rem;
+  margin: 0 auto;
+  height: 1px;
+  background: var(--rule);
+}

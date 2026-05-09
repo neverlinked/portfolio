@@ -1,0 +1,29 @@
+.footer {
+  display: flex;
+  gap: 2rem;
+  padding: 3rem 2rem 2rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+
+.footer a {
+  transition: color 120ms ease;
+}
+
+.footer a:hover {
+  color: var(--fg);
+}
+
+.arrow {
+  display: inline-block;
+  margin-left: 0.15rem;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    gap: 1.25rem;
+    padding: 2rem 1.25rem 1.5rem;
+  }
+}

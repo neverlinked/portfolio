@@ -1,0 +1,107 @@
+.banner {
+  display: grid;
+  grid-template-columns: minmax(0, 14rem) 1fr;
+  gap: 2rem;
+  padding: 1rem 0.5rem;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.welcome {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.ascii {
+  color: var(--accent);
+  font-size: 0.85rem;
+  line-height: 1;
+  white-space: pre;
+  margin: 0.25rem 0;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.heading {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.intro {
+  font-size: 0.9rem;
+  color: var(--fg);
+  line-height: 1.5;
+  max-width: 38rem;
+}
+
+.helpHint {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.kbd {
+  display: inline-block;
+  background: #1f1f1f;
+  color: var(--fg);
+  padding: 0.05rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+.subheading {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--fg);
+}
+
+.suggestions {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.suggestionBtn {
+  color: var(--accent);
+  text-align: left;
+  font-size: 0.9rem;
+  padding: 0.15rem 0;
+  transition: opacity 120ms ease;
+}
+
+.suggestionBtn:hover {
+  opacity: 0.75;
+}
+
+.arrow {
+  display: inline-block;
+  margin-right: 0.4rem;
+}
+
+@media (max-width: 720px) {
+  .banner {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  .ascii {
+    font-size: 0.75rem;
+  }
+}
